@@ -43,7 +43,7 @@
           "type": "text",
           "name": "t:names.text",
           "settings": {
-            "text": "<h4>made to move with you</h4>",
+            "text": "<h4>your chain of command</h4>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
@@ -69,7 +69,7 @@
           "type": "text",
           "name": "t:names.heading",
           "settings": {
-            "text": "<p>for the women always in motion&nbsp;</p>",
+            "text": "<p>for the woman who does it all</p>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
