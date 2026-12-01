@@ -16,6 +16,7 @@
       "blocks": {
         "announcement_BxgCk9": {
           "type": "_announcement",
+          "disabled": true,
           "settings": {
             "text": "The Court is Open. Use Code OPENCOURT25 for 25% off Sitewide. Discount auto applied in cart.",
             "link": "",
