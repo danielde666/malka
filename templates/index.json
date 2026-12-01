@@ -15,6 +15,7 @@
         "text_AT8kNp": {
           "type": "text",
           "name": "t:names.text",
+          "disabled": true,
           "settings": {
             "text": "<p>25% off sitewide</p>",
             "width": "fit-content",
@@ -42,7 +43,7 @@
           "type": "text",
           "name": "t:names.text",
           "settings": {
-            "text": "<h4>the court is open</h4>",
+            "text": "<h4>made to move with you</h4>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
@@ -68,7 +69,7 @@
           "type": "text",
           "name": "t:names.heading",
           "settings": {
-            "text": "<p>with code OPENCOURT25</p>",
+            "text": "<p>for the women always in motion&nbsp;</p>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
