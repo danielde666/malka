@@ -64,7 +64,7 @@
           "type": "text",
           "name": "t:names.heading",
           "settings": {
-            "text": "<h2>Garden Of Eden</h2>",
+            "text": "<h2>Vesper</h2>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
@@ -90,7 +90,7 @@
           "type": "text",
           "name": "t:names.text",
           "settings": {
-            "text": "<p>Inspired by the Garden of Eden, a palette of earth tones that reflects the queen within, in her most natural and grounded state.</p>",
+            "text": "<p>Introducing VESPER, a cooler, moodier expression of MALKA. Inspired by the allure of evening, the collection brings together three sophisticated shades and introduces silver hardware for the very first time.</p><p>A departure from our signature gold, VESPER embraces cooler tones, understated glamour, and a little mystery. Designed to complement your favorite silver jewelry, each piece effortlessly takes you from busy days to evenings out.</p>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
@@ -792,7 +792,7 @@
               "type": "text",
               "name": "t:names.caption",
               "settings": {
-                "text": "<h4>terra</h4>",
+                "text": "<h4>onyx</h4>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -857,7 +857,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<p>warm, foundational, quietly strong</p>",
+                    "text": "<p>bold, timeless, effortlessly powerful.</p>",
                     "width": "fit-content",
                     "max_width": "normal",
                     "alignment": "left",
@@ -975,7 +975,7 @@
               "type": "text",
               "name": "t:names.caption",
               "settings": {
-                "text": "<h4>olive</h4>",
+                "text": "<h4>pewter</h4>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -1040,7 +1040,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<p>grounded, enduring, rooted in nature</p>",
+                    "text": "<p>cool, understated, quietly luminous.</p>",
                     "width": "fit-content",
                     "max_width": "normal",
                     "alignment": "left",
@@ -1131,7 +1131,7 @@
               "type": "text",
               "name": "t:names.caption",
               "settings": {
-                "text": "<h4>ember</h4>",
+                "text": "<h4>amethyst</h4>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -1196,7 +1196,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<p>rich, bold, instinctive</p>",
+                    "text": "<p>rich, romantic, irresistibly mysterious.</p>",
                     "width": "fit-content",
                     "max_width": "normal",
                     "alignment": "left",
