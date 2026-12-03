@@ -670,7 +670,6 @@
         "static-header": {
           "type": "_product-list-content",
           "name": "t:names.header",
-          "disabled": true,
           "static": true,
           "settings": {
             "content_direction": "row",
@@ -705,7 +704,6 @@
             "product_list_text_qJrJ7t": {
               "type": "_product-list-text",
               "name": "t:names.collection_title",
-              "disabled": true,
               "settings": {
                 "text": "<h3>{{ closest.collection.title }}</h3>",
                 "width": "fit-content",
@@ -732,6 +730,7 @@
             "product_list_button_VgUkXh": {
               "type": "_product-list-button",
               "name": "t:names.product_list_button",
+              "disabled": true,
               "settings": {
                 "label": "View all",
                 "open_in_new_tab": false,
