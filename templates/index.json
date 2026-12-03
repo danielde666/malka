@@ -647,7 +647,7 @@
       "name": "t:names.products_grid",
       "settings": {
         "collection": "garden-of-eden",
-        "layout_type": "grid",
+        "layout_type": "carousel",
         "carousel_on_mobile": false,
         "max_products": 16,
         "columns": 2,
@@ -890,7 +890,7 @@
       "name": "t:names.products_grid",
       "settings": {
         "collection": "birth-of-venus",
-        "layout_type": "grid",
+        "layout_type": "carousel",
         "carousel_on_mobile": false,
         "max_products": 16,
         "columns": 2,
