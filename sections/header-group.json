@@ -14,11 +14,25 @@
     "header_announcements_9jGBFp": {
       "type": "header-announcements",
       "blocks": {
+        "announcement_T6yVQi": {
+          "type": "_announcement",
+          "name": "t:names.announcement",
+          "settings": {
+            "text": "Introducing VESPER. Silver hardware for the very first time. Shop now.",
+            "link": "",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "weight": "",
+            "letter_spacing": "normal",
+            "case": "none"
+          },
+          "blocks": {}
+        },
         "announcement_BxgCk9": {
           "type": "_announcement",
           "disabled": true,
           "settings": {
-            "text": "The Court is Open. Use Code OPENCOURT25 for 25% off Sitewide. Discount auto applied in cart.",
+            "text": "Buy one, get your second piece 40% off. Code PERFECTPAIR. Ends 12/14.",
             "link": "",
             "font": "var(--font-body--family)",
             "font_size": "0.625rem",
@@ -30,6 +44,7 @@
         }
       },
       "block_order": [
+        "announcement_T6yVQi",
         "announcement_BxgCk9"
       ],
       "disabled": true,
