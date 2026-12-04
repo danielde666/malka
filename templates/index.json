@@ -206,7 +206,7 @@
         "h1,.h1,h4,.h4 {font-size: 40px !important;}",
         "h3 *,.h3 * {font-size: 24px !important;}"
       ],
-      "name": "Vesper",
+      "name": "Vesper banner",
       "settings": {
         "media_type_1": "image",
         "image_1": "shopify://shop_images/Malka-all-three-colors.png",
@@ -602,6 +602,149 @@
         "padding-block-end": 100
       }
     },
+    "hero_PT8RVA": {
+      "type": "hero",
+      "blocks": {
+        "text_6TWni7": {
+          "type": "text",
+          "name": "t:names.text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>introducing</p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "rte",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_trEzTz": {
+          "type": "text",
+          "name": "t:names.text",
+          "disabled": true,
+          "settings": {
+            "text": "<h4>birth of venus</h4>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "h1",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_jPPcry": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<p>your chain of command for the queen who does it all</p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "h2",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground-heading)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "button_CYJ9Uf": {
+          "type": "button",
+          "name": "t:names.button",
+          "settings": {
+            "label": "shop all",
+            "link": "shopify://pages/shop-all",
+            "open_in_new_tab": false,
+            "style_class": "button",
+            "width": "custom",
+            "custom_width": 18,
+            "width_mobile": "custom",
+            "custom_width_mobile": 100
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_6TWni7",
+        "text_trEzTz",
+        "text_jPPcry",
+        "button_CYJ9Uf"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "h1,.h1,h4,.h4 {font-size: 40px !important;}"
+      ],
+      "name": "your chain of command",
+      "settings": {
+        "media_type_1": "image",
+        "image_1": "shopify://shop_images/wide-malka-banner-4.jpg",
+        "media_type_2": "image",
+        "stack_media_on_mobile": false,
+        "custom_mobile_media": true,
+        "media_type_1_mobile": "image",
+        "image_1_mobile": "shopify://shop_images/MALKA_583.heic",
+        "media_type_2_mobile": "image",
+        "link": "shopify://pages/birth-of-venus",
+        "open_in_new_tab": false,
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "space-between",
+        "vertical_alignment": "flex-end",
+        "align_baseline": true,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 20,
+        "section_width": "page-width",
+        "section_height": "full-screen",
+        "section_height_custom": 100,
+        "color_scheme": "scheme-6",
+        "toggle_overlay": false,
+        "overlay_color": "#1212124d",
+        "overlay_style": "gradient",
+        "gradient_direction": "to bottom",
+        "blurred_reflection": false,
+        "reflection_opacity": 75,
+        "padding-block-start": 100,
+        "padding-block-end": 100
+      }
+    },
     "section_TzpzQG": {
       "type": "section",
       "blocks": {
@@ -624,7 +767,7 @@
       "block_order": [
         "button_gFgGK7"
       ],
-      "name": "t:names.rich_text_section",
+      "name": "shop all button",
       "settings": {
         "content_direction": "column",
         "vertical_on_mobile": true,
@@ -874,7 +1017,7 @@
       "custom_css": [
         ".resource-list.resource-list--grid {max-width: 1000px; margin: 0 auto;}"
       ],
-      "name": "t:names.products_grid",
+      "name": "Featured collection: Vesper",
       "settings": {
         "collection": "birth-of-venus-copy-2",
         "layout_type": "carousel",
@@ -1116,7 +1259,7 @@
       "custom_css": [
         ".resource-list.resource-list--grid {max-width: 1000px; margin: 0 auto;}"
       ],
-      "name": "t:names.products_grid",
+      "name": "Featured collection: Garden of Eden",
       "settings": {
         "collection": "garden-of-eden",
         "layout_type": "carousel",
@@ -1358,7 +1501,7 @@
       "custom_css": [
         ".resource-list.resource-list--grid {max-width: 1000px; margin: 0 auto;}"
       ],
-      "name": "t:names.products_grid",
+      "name": "Featured collection: Birth of Venus",
       "settings": {
         "collection": "birth-of-venus",
         "layout_type": "carousel",
@@ -1491,7 +1634,7 @@
         "group_iitVB8",
         "image_kgbp6y"
       ],
-      "name": "t:names.image_with_text",
+      "name": "Image with Malka Logo",
       "settings": {
         "content_direction": "row",
         "vertical_on_mobile": true,
@@ -3247,7 +3390,7 @@
         }
       },
       "disabled": true,
-      "name": "t:names.editorial",
+      "name": "Editorial - garden of eden",
       "settings": {
         "media_position": "left",
         "media_width": "medium",
@@ -3404,7 +3547,7 @@
         }
       },
       "disabled": true,
-      "name": "t:names.editorial",
+      "name": "Editorial - garden of eden",
       "settings": {
         "media_position": "right",
         "media_width": "medium",
@@ -3561,7 +3704,7 @@
         }
       },
       "disabled": true,
-      "name": "t:names.editorial",
+      "name": "Editorial - garden of eden",
       "settings": {
         "media_position": "left",
         "media_width": "medium",
@@ -4208,6 +4351,7 @@
     "hero_jVaWmY",
     "hero_EMBDMb",
     "hero_KGArG7",
+    "hero_PT8RVA",
     "section_TzpzQG",
     "product_list_jFUPyF",
     "product_list_fUmWmJ",
