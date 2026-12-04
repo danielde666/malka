@@ -3581,7 +3581,7 @@
           "static": true,
           "settings": {
             "media_type": "image",
-            "image": "shopify://shop_images/MALKA_180_a542eead-ed43-4764-b54f-59fe9b2afa4b.jpg",
+            "image": "shopify://shop_images/malka-black-circular-long_3.png",
             "link": "shopify://products/ember-crossbody",
             "video_loop": true,
             "video_autoplay": false,
@@ -3603,7 +3603,7 @@
               "type": "text",
               "name": "t:names.caption",
               "settings": {
-                "text": "<h4>garden of eden</h4>",
+                "text": "<h4>vesper</h4>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -3700,7 +3700,7 @@
               "type": "button",
               "settings": {
                 "label": "Shop now",
-                "link": "shopify://products/ember-crossbody",
+                "link": "shopify://pages/vesper",
                 "open_in_new_tab": false,
                 "style_class": "link",
                 "width": "fit-content",
