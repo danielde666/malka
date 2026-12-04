@@ -108,7 +108,7 @@
               "type": "text",
               "name": "t:names.heading",
               "settings": {
-                "text": "<p>Three captivating shades. Silver hardware for the very first time.&nbsp;<br/>One for you, your second piece 40% off.&nbsp;</p>",
+                "text": "<p>Three captivating shades. Silver hardware for the very first time.&nbsp;<br/>One for you, your second piece 40% off with code PERFECTPAIR</p>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
