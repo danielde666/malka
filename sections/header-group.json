@@ -18,8 +18,8 @@
           "type": "_announcement",
           "name": "t:names.announcement",
           "settings": {
-            "text": "Buy one, get your second piece 40% off. Code PERFECTPAIR. Ends 12/14.",
-            "link": "",
+            "text": "Introducing VESPER. Silver hardware for the very first time. Shop now.",
+            "link": "shopify://collections/birth-of-venus-copy-2",
             "font": "var(--font-body--family)",
             "font_size": "1rem",
             "weight": "",
@@ -31,7 +31,7 @@
         "announcement_BxgCk9": {
           "type": "_announcement",
           "settings": {
-            "text": "Introducing VESPER. Silver hardware for the very first time. Shop now.",
+            "text": "Buy one, get your second piece 40% off. Code PERFECTPAIR. Ends 12/13 at midnight.",
             "link": "",
             "font": "var(--font-body--family)",
             "font_size": "0.625rem",
@@ -51,7 +51,7 @@
       ],
       "name": "t:names.announcement_bar",
       "settings": {
-        "speed": 3,
+        "speed": 5,
         "section_width": "full-width",
         "color_scheme": "scheme-2",
         "divider_width": 0,
