@@ -694,7 +694,7 @@
               "type": "_product-list-text",
               "name": "t:names.collection_title",
               "settings": {
-                "text": "<h3>{{ closest.collection.title }}</h3>",
+                "text": "<h3><a href=\"/pages/vesper\" title=\"Vesper\">{{ closest.collection.title }}</a></h3>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -936,7 +936,7 @@
               "type": "_product-list-text",
               "name": "t:names.collection_title",
               "settings": {
-                "text": "<h3>{{ closest.collection.title }}</h3>",
+                "text": "<h3><a href=\"/pages/garden-of-eden\" title=\"Garden of Eden\">{{ closest.collection.title }}</a></h3>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -1178,7 +1178,7 @@
               "type": "_product-list-text",
               "name": "t:names.collection_title",
               "settings": {
-                "text": "<h3>{{ closest.collection.title }}</h3>",
+                "text": "<h3><a href=\"/pages/birth-of-venus\" title=\"Birth of Venus\">{{ closest.collection.title }}</a></h3>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -1415,10 +1415,10 @@
             "link": "shopify://pages/garden-of-eden",
             "open_in_new_tab": false,
             "placeholder": "",
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
+            "padding-block-start": 40,
+            "padding-block-end": 40,
+            "padding-inline-start": 40,
+            "padding-inline-end": 40
           },
           "blocks": {
             "icon_HeKeAD": {
@@ -1469,7 +1469,7 @@
           "settings": {
             "image": "shopify://shop_images/Photo_Mar_10_2026_1_19_39_PM.png",
             "link": "shopify://pages/shop-all",
-            "image_ratio": "portrait",
+            "image_ratio": "square",
             "width": "fill",
             "custom_width": 92,
             "width_mobile": "fill",
@@ -1502,7 +1502,7 @@
         "horizontal_alignment_flex_direction_column": "flex-start",
         "vertical_alignment_flex_direction_column": "center",
         "gap": 0,
-        "section_width": "page-width",
+        "section_width": "full-width",
         "section_height": "",
         "section_height_custom": 50,
         "color_scheme": "scheme-1",
@@ -1518,7 +1518,7 @@
         "overlay_style": "solid",
         "gradient_direction": "to top",
         "padding-block-start": 40,
-        "padding-block-end": 40
+        "padding-block-end": 0
       }
     },
     "section_nHAaD4": {
@@ -3603,7 +3603,7 @@
               "type": "text",
               "name": "t:names.caption",
               "settings": {
-                "text": "<h4>onyx crossbody</h4>",
+                "text": "<h4>vesper</h4>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -3700,7 +3700,7 @@
               "type": "button",
               "settings": {
                 "label": "Shop now",
-                "link": "shopify://products/onyx-crossbody",
+                "link": "shopify://pages/vesper",
                 "open_in_new_tab": false,
                 "style_class": "link",
                 "width": "fit-content",
