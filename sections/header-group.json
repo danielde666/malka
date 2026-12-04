@@ -18,7 +18,7 @@
           "type": "_announcement",
           "name": "t:names.announcement",
           "settings": {
-            "text": "Introducing VESPER. Silver hardware for the very first time. Shop now.",
+            "text": "Buy one, get your second piece 40% off. Code PERFECTPAIR. Ends 12/14.",
             "link": "",
             "font": "var(--font-body--family)",
             "font_size": "1rem",
@@ -31,7 +31,7 @@
         "announcement_BxgCk9": {
           "type": "_announcement",
           "settings": {
-            "text": "Buy one, get your second piece 40% off. Code PERFECTPAIR. Ends 12/14.",
+            "text": "Introducing VESPER. Silver hardware for the very first time. Shop now.",
             "link": "",
             "font": "var(--font-body--family)",
             "font_size": "0.625rem",
