@@ -40,7 +40,7 @@
             "border_opacity": 100,
             "border_radius": 61,
             "toggle_overlay": false,
-            "overlay_color": "#3F0E27",
+            "overlay_color": "#3f0e27",
             "overlay_style": "solid",
             "gradient_direction": "to bottom",
             "link": "",
@@ -3828,12 +3828,28 @@
                 "custom_width_mobile": 100
               },
               "blocks": {}
+            },
+            "button_BfUBYx": {
+              "type": "button",
+              "name": "t:names.button",
+              "settings": {
+                "label": "vesper",
+                "link": "shopify://pages/vesper",
+                "open_in_new_tab": false,
+                "style_class": "button-secondary",
+                "width": "custom",
+                "custom_width": 20,
+                "width_mobile": "fit-content",
+                "custom_width_mobile": 100
+              },
+              "blocks": {}
             }
           },
           "block_order": [
             "text_WEL8YV",
             "button_bebLmh",
-            "button_NVnm98"
+            "button_NVnm98",
+            "button_BfUBYx"
           ]
         }
       },
