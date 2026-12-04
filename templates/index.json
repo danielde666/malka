@@ -12,7 +12,237 @@
     "hero_jVaWmY": {
       "type": "hero",
       "blocks": {
-        "text_AT8kNp": {
+        "group_prEY7g": {
+          "type": "group",
+          "name": "t:names.group",
+          "settings": {
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "center",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 0,
+            "width": "custom",
+            "custom_width": 71,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 61,
+            "toggle_overlay": false,
+            "overlay_color": "#3F0E27",
+            "overlay_style": "solid",
+            "gradient_direction": "to bottom",
+            "link": "",
+            "open_in_new_tab": false,
+            "placeholder": "",
+            "padding-block-start": 20,
+            "padding-block-end": 20,
+            "padding-inline-start": 60,
+            "padding-inline-end": 60
+          },
+          "blocks": {
+            "text_6zCWm4": {
+              "type": "text",
+              "name": "t:names.text",
+              "settings": {
+                "text": "<p>introducing VESPER</p>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font": "var(--font-heading--family)",
+                "font_size": "1.25rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_w9kmJe": {
+              "type": "text",
+              "name": "t:names.text",
+              "settings": {
+                "text": "<h4>a new mood. a silver lining</h4>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "h1",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 20,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_ihDDa3": {
+              "type": "text",
+              "name": "t:names.heading",
+              "settings": {
+                "text": "<p>Three captivating shades. Silver hardware for the very first time.&nbsp;<br/>One for you, your second piece 40% off.&nbsp;</p>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground-heading)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "group_8Mm8cT": {
+              "type": "group",
+              "name": "t:names.group",
+              "settings": {
+                "content_direction": "row",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "center",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "center",
+                "gap": 0,
+                "width": "fill",
+                "custom_width": 100,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "custom_height": 100,
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "background_media": "none",
+                "video_position": "cover",
+                "background_image_position": "cover",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "link": "",
+                "open_in_new_tab": false,
+                "placeholder": "",
+                "padding-block-start": 32,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "button_PNqbwp": {
+                  "type": "button",
+                  "name": "t:names.button",
+                  "settings": {
+                    "label": "shop the collection",
+                    "link": "shopify://pages/vesper",
+                    "open_in_new_tab": false,
+                    "style_class": "button",
+                    "width": "fit-content",
+                    "custom_width": 23,
+                    "width_mobile": "custom",
+                    "custom_width_mobile": 100
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "button_PNqbwp"
+              ]
+            }
+          },
+          "block_order": [
+            "text_6zCWm4",
+            "text_w9kmJe",
+            "text_ihDDa3",
+            "group_8Mm8cT"
+          ]
+        }
+      },
+      "block_order": [
+        "group_prEY7g"
+      ],
+      "custom_css": [
+        "h1,.h1,h4,.h4 {font-size: 40px !important;}",
+        "h3 *,.h3 * {font-size: 24px !important;}"
+      ],
+      "name": "Vesper",
+      "settings": {
+        "media_type_1": "image",
+        "image_1": "shopify://shop_images/Malka-all-three-colors.png",
+        "media_type_2": "image",
+        "stack_media_on_mobile": false,
+        "custom_mobile_media": true,
+        "media_type_1_mobile": "image",
+        "media_type_2_mobile": "image",
+        "link": "",
+        "open_in_new_tab": false,
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "space-between",
+        "vertical_alignment": "flex-end",
+        "align_baseline": true,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 20,
+        "section_width": "page-width",
+        "section_height": "full-screen",
+        "section_height_custom": 100,
+        "color_scheme": "scheme-6",
+        "toggle_overlay": false,
+        "overlay_color": "#1212124d",
+        "overlay_style": "gradient",
+        "gradient_direction": "to bottom",
+        "blurred_reflection": false,
+        "reflection_opacity": 75,
+        "padding-block-start": 0,
+        "padding-block-end": 100
+      }
+    },
+    "hero_EMBDMb": {
+      "type": "hero",
+      "blocks": {
+        "text_3VmwpA": {
           "type": "text",
           "name": "t:names.text",
           "disabled": true,
@@ -39,7 +269,7 @@
           },
           "blocks": {}
         },
-        "text_ECnmca": {
+        "text_bBM6wV": {
           "type": "text",
           "name": "t:names.text",
           "settings": {
@@ -65,7 +295,7 @@
           },
           "blocks": {}
         },
-        "text_YLPk4p": {
+        "text_zrQAFL": {
           "type": "text",
           "name": "t:names.heading",
           "settings": {
@@ -91,7 +321,7 @@
           },
           "blocks": {}
         },
-        "group_6Fhqf4": {
+        "group_4YGrAJ": {
           "type": "group",
           "name": "t:names.group",
           "settings": {
@@ -131,7 +361,7 @@
             "padding-inline-end": 0
           },
           "blocks": {
-            "button_zPrGKy": {
+            "button_4nqDHT": {
               "type": "button",
               "name": "t:names.button",
               "settings": {
@@ -146,7 +376,7 @@
               },
               "blocks": {}
             },
-            "button_PNqbwp": {
+            "button_nrNGD9": {
               "type": "button",
               "name": "t:names.button",
               "settings": {
@@ -163,17 +393,18 @@
             }
           },
           "block_order": [
-            "button_zPrGKy",
-            "button_PNqbwp"
+            "button_4nqDHT",
+            "button_nrNGD9"
           ]
         }
       },
       "block_order": [
-        "text_AT8kNp",
-        "text_ECnmca",
-        "text_YLPk4p",
-        "group_6Fhqf4"
+        "text_3VmwpA",
+        "text_bBM6wV",
+        "text_zrQAFL",
+        "group_4YGrAJ"
       ],
+      "disabled": true,
       "custom_css": [
         "h1,.h1,h4,.h4 {font-size: 40px !important;}",
         "h3 *,.h3 * {font-size: 24px !important;}"
@@ -3645,6 +3876,7 @@
   },
   "order": [
     "hero_jVaWmY",
+    "hero_EMBDMb",
     "hero_KGArG7",
     "section_TzpzQG",
     "product_list_jFUPyF",
