@@ -65,7 +65,7 @@
     "cart_price_font": "secondary",
     "auto_open_cart_drawer": true,
     "show_cart_note": false,
-    "show_add_discount_code": false,
+    "show_add_discount_code": true,
     "show_installments": false,
     "show_accelerated_checkout_buttons": false,
     "empty_cart_button_link": "shopify://collections/garden-of-eden",
