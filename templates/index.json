@@ -3882,7 +3882,7 @@
           "settings": {
             "media_type": "image",
             "image": "shopify://shop_images/malka-grey-circular-short_1.png",
-            "link": "shopify://products/ember-crossbody",
+            "link": "shopify://products/pewter-wristlet",
             "video_loop": true,
             "video_autoplay": false,
             "image_position": "cover",
@@ -4039,7 +4039,7 @@
           "settings": {
             "media_type": "image",
             "image": "shopify://shop_images/malka-purple-circular-long_a13dc9b2-7019-4eb7-886b-bfdc1f45508f.png",
-            "link": "shopify://products/ember-crossbody",
+            "link": "shopify://products/amethyst-crossbody",
             "video_loop": true,
             "video_autoplay": false,
             "image_position": "cover",
