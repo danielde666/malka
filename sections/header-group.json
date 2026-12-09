@@ -18,7 +18,7 @@
           "type": "_announcement",
           "name": "t:names.announcement",
           "settings": {
-            "text": "Introducing VESPER. Silver hardware for the very first time. Shop now.",
+            "text": "Introducing VESPER. Silver hardware for the very first time. Order by 12/13 to get all orders in time for Christmas.",
             "link": "shopify://collections/birth-of-venus-copy-2",
             "font": "var(--font-body--family)",
             "font_size": "1rem",
