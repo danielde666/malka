@@ -14,16 +14,15 @@
     "header_announcements_9jGBFp": {
       "type": "header-announcements",
       "blocks": {
-        "announcement_emM4TF": {
+        "announcement_BxgCk9": {
           "type": "_announcement",
-          "name": "t:names.announcement",
           "settings": {
-            "text": "Order by 12/14 to get in time for Christmas!&nbsp;",
+            "text": "Introducing VESPER.&nbsp;Silver hardware for the very first time.&nbsp;Order by 12/14 to get your MALKA in time for Christmas.",
             "link": "",
             "font": "var(--font-body--family)",
-            "font_size": "1rem",
+            "font_size": "0.625rem",
             "weight": "",
-            "letter_spacing": "normal",
+            "letter_spacing": "tight",
             "case": "none"
           },
           "blocks": {}
@@ -41,25 +40,11 @@
             "case": "none"
           },
           "blocks": {}
-        },
-        "announcement_BxgCk9": {
-          "type": "_announcement",
-          "settings": {
-            "text": "Introducing VESPER.&nbsp;Silver hardware for the very first time.&nbsp;",
-            "link": "",
-            "font": "var(--font-body--family)",
-            "font_size": "0.625rem",
-            "weight": "",
-            "letter_spacing": "tight",
-            "case": "none"
-          },
-          "blocks": {}
         }
       },
       "block_order": [
-        "announcement_emM4TF",
-        "announcement_T6yVQi",
-        "announcement_BxgCk9"
+        "announcement_BxgCk9",
+        "announcement_T6yVQi"
       ],
       "custom_css": [
         "* {font-family: \"SuisseIntl\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif !important; line-height: 16px; font-size: 12px !important;}"
