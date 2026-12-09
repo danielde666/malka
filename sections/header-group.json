@@ -14,11 +14,25 @@
     "header_announcements_9jGBFp": {
       "type": "header-announcements",
       "blocks": {
+        "announcement_emM4TF": {
+          "type": "_announcement",
+          "name": "t:names.announcement",
+          "settings": {
+            "text": "Order by 12/14 to get in time for Christmas!&nbsp;",
+            "link": "",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "weight": "",
+            "letter_spacing": "normal",
+            "case": "none"
+          },
+          "blocks": {}
+        },
         "announcement_T6yVQi": {
           "type": "_announcement",
           "name": "t:names.announcement",
           "settings": {
-            "text": "Introducing VESPER. Silver hardware for the very first time. Order by 12/13 to get in time for Christmas.",
+            "text": "Buy one, get your second piece 40% off. Code PERFECTPAIR. Ends 12/13 at midnight.",
             "link": "shopify://collections/birth-of-venus-copy-2",
             "font": "var(--font-body--family)",
             "font_size": "1rem",
@@ -31,7 +45,7 @@
         "announcement_BxgCk9": {
           "type": "_announcement",
           "settings": {
-            "text": "Buy one, get your second piece 40% off. Code PERFECTPAIR. Ends 12/13 at midnight.",
+            "text": "Introducing VESPER.&nbsp;Silver hardware for the very first time.&nbsp;",
             "link": "",
             "font": "var(--font-body--family)",
             "font_size": "0.625rem",
@@ -43,6 +57,7 @@
         }
       },
       "block_order": [
+        "announcement_emM4TF",
         "announcement_T6yVQi",
         "announcement_BxgCk9"
       ],
