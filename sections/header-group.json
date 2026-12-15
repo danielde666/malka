@@ -31,7 +31,7 @@
           "type": "_announcement",
           "name": "t:names.announcement",
           "settings": {
-            "text": "Buy one, get your second piece 40% off. Code PERFECTPAIR. Ends 12/13 at midnight.",
+            "text": "Buy one, get your second piece 40% off. Code PERFECTPAIR. Ends 12/14 at midnight.",
             "link": "shopify://collections/birth-of-venus-copy-2",
             "font": "var(--font-body--family)",
             "font_size": "1rem",
