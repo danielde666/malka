@@ -1,3 +1,4 @@
+{%- unless closest.product.available -%}
 <div
   class="
     phone-case-block
@@ -16,6 +17,7 @@
     current_section_id: section.id
   %}
 </div>
+{%- endunless -%}
 
 {% stylesheet %}
   /* Sticky bars span to the screen edge; the offset is padding so the background has no gaps.
