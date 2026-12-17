@@ -1,3 +1,7 @@
+{%- comment -%}
+  @param {boolean} [can_add_to_cart] - When explicitly false (sold out), nothing is rendered.
+{%- endcomment -%}
+{%- unless can_add_to_cart == false -%}
 {% liquid
   assign uid = 'phone-case-' | append: uid
   assign has_tag_label = false
@@ -236,3 +240,4 @@
   }, 250);
 })();
 </script>
+{%- endunless -%}

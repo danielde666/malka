@@ -1,21 +1,56 @@
-<div
-  class="
-    phone-case-block
-    {%- if block.settings.sticky_mobile %} phone-case-block--sticky-mobile{% endif %}
-    {%- if block.settings.sticky_desktop %} phone-case-block--sticky-desktop{% endif %}
-  "
-  style="--sticky-offset: {{ block.settings.sticky_offset }}px;"
->
-  {% render 'phone-case',
-    case_product: block.settings.case_product,
-    tag_product: block.settings.tag_product,
-    label: block.settings.label,
-    tag_label: block.settings.tag_label,
-    none_label: block.settings.none_label,
-    uid: block.id,
-    current_section_id: section.id
-  %}
-</div>
+{%- liquid
+  # Same sold out logic as blocks/buy-buttons.liquid, based on the selected variant.
+  # Use the page's `product`, not `closest.product`: this block has product settings of its own
+  # (case_product / tag_product), so closest.product resolves to the case product instead.
+  assign variant = product.selected_or_first_available_variant
+  assign inventory_quantity = variant.inventory_quantity
+  assign inventory_policy = variant.inventory_policy
+
+  if variant.inventory_management == 'shopify'
+    assign inventory_managed = true
+  endif
+
+  if variant.quantity_rule.min > variant.inventory_quantity and inventory_managed and inventory_policy == 'deny'
+    assign quantity_rule_soldout = true
+  endif
+
+  if inventory_managed
+    if inventory_quantity <= 0 and inventory_policy == 'deny' or quantity_rule_soldout
+      assign can_add_to_cart = false
+    else
+      assign can_add_to_cart = true
+    endif
+  else
+    if variant != null
+      assign can_add_to_cart = true
+    else
+      assign can_add_to_cart = false
+    endif
+  endif
+-%}
+
+{%- if can_add_to_cart -%}
+  <div
+    class="
+      phone-case-block
+      {%- if block.settings.sticky_mobile %} phone-case-block--sticky-mobile{% endif %}
+      {%- if block.settings.sticky_desktop %} phone-case-block--sticky-desktop{% endif %}
+    "
+    style="--sticky-offset: {{ block.settings.sticky_offset }}px;"
+    {{ block.shopify_attributes }}
+  >
+    {% render 'phone-case',
+      case_product: block.settings.case_product,
+      tag_product: block.settings.tag_product,
+      label: block.settings.label,
+      tag_label: block.settings.tag_label,
+      none_label: block.settings.none_label,
+      uid: block.id,
+      current_section_id: section.id,
+      can_add_to_cart: can_add_to_cart
+    %}
+  </div>
+{%- endif -%}
 
 {% stylesheet %}
   /* Sticky bars span to the screen edge; the offset is padding so the background has no gaps.
@@ -60,6 +95,7 @@
 {% schema %}
 {
   "name": "Phone case",
+  "tag": null,
   "settings": [
     {
       "type": "product",
