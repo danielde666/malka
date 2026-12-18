@@ -165,6 +165,7 @@
             "phone_case_ifmAJg": {
               "type": "phone-case",
               "name": "Phone case",
+              "disabled": true,
               "settings": {
                 "case_product": "clear-case",
                 "tag_product": "phone-insert",
@@ -198,6 +199,20 @@
                 "corner_radius": 0,
                 "padding-block-start": 15,
                 "padding-block-end": 25,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "variant_picker_8kxfcz": {
+              "type": "variant-picker",
+              "name": "t:names.product_variant_picker",
+              "settings": {
+                "variant_style": "dropdowns",
+                "show_swatches": true,
+                "alignment": "left",
+                "padding-block-start": 0,
+                "padding-block-end": 8,
                 "padding-inline-start": 0,
                 "padding-inline-end": 0
               },
@@ -418,6 +433,7 @@
             "group_icgrde",
             "phone_case_ifmAJg",
             "text_aEtTtq",
+            "variant_picker_8kxfcz",
             "text_HEVYfb",
             "text_WFRVh7",
             "popup_link_Mw69w7",
